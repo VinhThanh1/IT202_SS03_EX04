@@ -1,5 +1,5 @@
-create database ss03_ex5;
-use ss03_ex5;
+create database ss03_ex4;
+use ss03_ex4;
 
 /*
 								|	Hard Delete					|	Soft Delete
